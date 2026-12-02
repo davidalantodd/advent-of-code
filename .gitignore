@@ -483,4 +483,6 @@ build-iPhoneSimulator/
 .history
 .ionide
 
+data.txt
+
 # End of https://www.toptal.com/developers/gitignore/api/c,go,ruby,node,python,visualstudiocode,macos
